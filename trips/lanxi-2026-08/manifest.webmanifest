@@ -1,0 +1,10 @@
+{
+  "name": "兰溪三天逛吃 · 随身执行版",
+  "short_name": "兰溪攻略",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f7f3ea",
+  "theme_color": "#14372f",
+  "lang": "zh-CN",
+  "icons": [{"src":"../../assets/icon.svg","sizes":"any","type":"image/svg+xml"}]
+}

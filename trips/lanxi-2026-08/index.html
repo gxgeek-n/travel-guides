@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="theme-color" content="#14372f">
+  <meta name="description" content="2026年8月杭州自驾兰溪三天两晚交互攻略">
+  <title>兰溪三天逛吃 · 随身执行版</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="../../assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/trip.css?v=1">
+</head>
+<body>
+  <header class="hero">
+    <nav class="topbar" aria-label="页面导航">
+      <a class="brand" href="../../">← 旅行手册</a>
+      <div class="top-actions">
+        <button id="copy-plan" class="ghost">复制行程</button>
+        <button id="install-app" class="ghost" hidden>加到桌面</button>
+      </div>
+    </nav>
+    <div id="top" class="hero-copy">
+      <p class="eyebrow">杭州出发 · 双人自驾 · 万固开元两晚</p>
+      <h1>暗河、早茶与兰江晚风</h1>
+      <p>一份能在路上直接点、直接勾、直接导航的攻略。上午抓住户外窗口，午后把炎热和雷雨交给泳池与室内。</p>
+      <div class="hero-stats">
+        <span><b>3</b> 天</span><span><b>2</b> 人</span><span><b>¥760</b> 两晚酒店</span><span><b>约 ¥2.4k–2.8k</b> 双人</span>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="control-deck" aria-label="行程控制">
+      <div><p class="label">现场模式</p><div class="segmented" id="weather-mode"><button data-mode="normal" aria-pressed="true">常规路线</button><button data-mode="rain" aria-pressed="false">雷雨路线</button></div></div>
+      <div><p class="label">周日古村</p><select id="day3-plan" aria-label="周日古村方案"><option value="zhuge">诸葛八卦村 · 深度看古建</option><option value="zhiyan">芝堰古村 · 免费慢逛</option><option value="return">雷雨直接返杭</option></select></div>
+      <p id="mode-advice" class="advice" aria-live="polite"></p>
+    </section>
+    <section aria-labelledby="today-title">
+      <div class="section-head"><div><p class="eyebrow">ITINERARY</p><h2 id="today-title">按天执行</h2></div><div class="day-tabs" id="day-tabs" role="tablist"></div></div>
+      <article class="day-panel" id="day-panel"></article>
+    </section>
+    <section aria-labelledby="map-title">
+      <div class="section-head"><div><p class="eyebrow">REAL ROUTE</p><h2 id="map-title">当天真实路线</h2></div><span class="source-pill">高德路线快照</span></div>
+      <div class="map-shell"><img id="route-map" alt="当天路线地图"><div class="map-side"><p id="map-caption"></p><div id="route-links" class="route-links"></div><p class="fine">快照用于看方位；出发时点“高德导航”刷新拥堵。网页不保存、也不公开任何地图密钥。</p></div></div>
+    </section>
+    <section aria-labelledby="food-title">
+      <div class="section-head"><div><p class="eyebrow">LOCAL FOOD</p><h2 id="food-title">面馆与本地馆子</h2></div><label class="search"><span>搜索</span><input id="food-search" placeholder="牛肉面 / 夜宵 / 猪肝"></label></div>
+      <div class="filter-row" id="food-filters" aria-label="餐厅筛选"></div><div id="food-grid" class="food-grid"></div>
+    </section>
+    <section aria-labelledby="budget-title">
+      <div class="section-head"><div><p class="eyebrow">BUDGET</p><h2 id="budget-title">双人预算计算器</h2></div><div class="budget-total"><small>当前组合</small><strong id="budget-total-value">¥0</strong></div></div>
+      <div id="budget-list" class="budget-list"></div><p class="fine">区间是执行预算，不是结算单；酒店按两晚 ¥760 计。勾选会自动保存在这台设备。</p>
+    </section>
+    <section aria-labelledby="check-title">
+      <div class="section-head"><div><p class="eyebrow">BEFORE GO</p><h2 id="check-title">出发前复核</h2></div><button id="reset-all" class="text-button">清空勾选</button></div><div id="checklist" class="checklist"></div>
+    </section>
+  </main>
+  <footer><p>证据等级：地图 POI / 官方页用于事实核验；社交平台 AI 汇总只作为口味与排队线索。营业、票价、天气以当天为准。</p><p><a href="../../" style="color:inherit">返回旅行手册首页</a></p></footer>
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script src="data.js?v=1"></script><script src="../../assets/trip-app.js?v=1"></script>
+</body>
+</html>

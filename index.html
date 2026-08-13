@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="theme-color" content="#14372f">
+  <title>旅行手册 · gxgeek</title>
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/trip.css">
+  <style>
+    .guide-index { min-height: 100vh; }
+    .guide-list { display: grid; grid-template-columns: repeat(auto-fit,minmax(280px,1fr)); gap: 16px; }
+    .guide-card { padding: 24px; color: inherit; background: var(--card); border: 1px solid var(--line); border-radius: 18px; box-shadow: var(--shadow); text-decoration: none; }
+    .guide-card:hover { border-color: var(--green); transform: translateY(-2px); }
+    .guide-card h2 { margin: 8px 0 12px; font-size: 1.8rem; }
+    .guide-card p { color: var(--muted); }
+    .guide-card .meta { display: flex; flex-wrap: wrap; gap: 7px; }
+  </style>
+</head>
+<body class="guide-index">
+  <header class="hero">
+    <nav class="topbar"><span class="brand">旅行手册</span><span>公开链接 · 不放订单与密钥</span></nav>
+    <div class="hero-copy">
+      <p class="eyebrow">PERSONAL TRAVEL LIBRARY</p>
+      <h1>把攻略变成路上能用的工具</h1>
+      <p>每次旅行一张独立手册：路线、吃饭、天气备选、预算与导航集中在一起。</p>
+    </div>
+  </header>
+  <main>
+    <section>
+      <div class="section-head"><div><p class="eyebrow">TRIPS</p><h2>已整理行程</h2></div></div>
+      <div class="guide-list">
+        <a class="guide-card" href="trips/lanxi-2026-08/">
+          <p class="eyebrow">2026.08 · 浙江</p>
+          <h2>兰溪三天逛吃</h2>
+          <p>游埠早茶、地下长河、兰溪面馆与古村路线；支持雷雨切换、预算计算和高德导航。</p>
+          <div class="meta"><span class="tag">3天2晚</span><span class="tag">杭州自驾</span><span class="tag">双人</span></div>
+        </a>
+      </div>
+    </section>
+  </main>
+  <footer><p>页面内容仅用于个人旅行规划参考；价格、天气、营业与安全状态以出发当天核验为准。</p></footer>
+</body>
+</html>
