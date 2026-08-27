@@ -1,0 +1,335 @@
+[
+  {
+    "id": "gdmuseum-summer-hours",
+    "title": "广东省博物馆 2026 暑期延时开放公告",
+    "url": "https://www.gdmuseum.org.cn/cn/col51/18013",
+    "type": "official",
+    "role": "fact",
+    "language": "zh-CN",
+    "status": "confirmed",
+    "checkedAt": "2026-08-23",
+    "supports": [
+      "opening-hours",
+      "last-entry"
+    ],
+    "recheckBefore": "2026-08-27",
+    "notes": "8 月 30 日前延时至 21:00、20:00 停止入馆。"
+  },
+  {
+    "id": "gdmuseum-halls-suspended",
+    "title": "广东省博物馆相关展厅维护公告",
+    "url": "https://www.gdmuseum.org.cn/cn/col51/18020",
+    "type": "official",
+    "role": "fact",
+    "language": "zh-CN",
+    "status": "confirmed",
+    "checkedAt": "2026-08-24",
+    "supports": [
+      "closure"
+    ],
+    "recheckBefore": "2026-08-27"
+  },
+  {
+    "id": "gdmuseum-guangdong-history",
+    "title": "广东历史文化陈列",
+    "url": "https://www.gdmuseum.org.cn/cn/col9/748",
+    "type": "official",
+    "role": "fact",
+    "language": "zh-CN",
+    "status": "confirmed",
+    "checkedAt": "2026-08-23",
+    "supports": [
+      "exhibition-content"
+    ],
+    "recheckBefore": "2026-08-27",
+    "notes": "周五参观第一优先。"
+  },
+  {
+    "id": "gdmuseum-trade",
+    "title": "互利天下：广东外贸一千年",
+    "url": "https://www.gdmuseum.org.cn/cn/col9/17183",
+    "type": "official",
+    "role": "fact",
+    "language": "zh-CN",
+    "status": "confirmed",
+    "checkedAt": "2026-08-23",
+    "supports": [
+      "exhibition-content",
+      "exhibition-dates"
+    ],
+    "recheckBefore": "2026-08-27",
+    "notes": "周五参观第二优先。"
+  },
+  {
+    "id": "bingsheng-zhujiang-new-town",
+    "title": "炳胜品味珠江新城旗舰店",
+    "url": "https://www.bingsheng.com/mapOffice_Detail_3/16.html",
+    "type": "official",
+    "role": "fact",
+    "language": "zh-CN",
+    "status": "confirmed",
+    "checkedAt": "2026-08-23",
+    "supports": [
+      "identity",
+      "address",
+      "reservation-contact"
+    ],
+    "recheckBefore": "2026-08-27",
+    "notes": "位于省博对面；具体菜单、价格和订位以门店为准。"
+  },
+  {
+    "id": "gz-restaurant-wenchang",
+    "title": "广州酒家文昌总店",
+    "url": "https://www.gzr.com.cn/product/guangzhoujiujia/50.html",
+    "type": "official",
+    "role": "fact",
+    "language": "zh-CN",
+    "status": "confirmed",
+    "checkedAt": "2026-08-23",
+    "supports": [
+      "identity",
+      "address",
+      "heritage-context"
+    ],
+    "recheckBefore": "2026-08-27",
+    "notes": "营业时间、订位和菜品库存仍须临行核验。"
+  },
+  {
+    "id": "panxi-operator",
+    "title": "泮溪酒家｜四洲集团",
+    "url": "https://www.fourseasgroup.com.hk/zh-hans/%E9%A4%90%E9%A5%AE/%E6%B3%AE%E6%BA%AA%E9%85%92%E5%AE%B6/",
+    "type": "official",
+    "role": "fact",
+    "language": "zh-CN",
+    "status": "confirmed",
+    "checkedAt": "2026-08-23",
+    "supports": [
+      "identity",
+      "heritage-context",
+      "signature-dishes"
+    ],
+    "recheckBefore": "2026-08-27",
+    "notes": "早茶时段与排队情况以门店当天为准。"
+  },
+  {
+    "id": "amap-poi-route-check",
+    "title": "高德 Web Service POI 与路线核验",
+    "url": "https://www.amap.com/",
+    "type": "map",
+    "role": "fact",
+    "language": "zh-CN",
+    "status": "confirmed",
+    "checkedAt": "2026-08-23",
+    "supports": [
+      "identity",
+      "coordinates",
+      "route-duration-reference",
+      "map-listing-hours"
+    ],
+    "recheckBefore": "2026-08-27",
+    "notes": "地图信息不单独证明未来营业、菜单库存或实时交通；机场酒店坐标只是占位。"
+  },
+  {
+    "id": "open-meteo-models-2026-08-23",
+    "title": "Open-Meteo ECMWF / GFS / JMA 模型比较",
+    "url": "https://open-meteo.com/",
+    "type": "weather-model",
+    "role": "fact",
+    "language": "en",
+    "status": "confirmed",
+    "checkedAt": "2026-08-23",
+    "supports": [
+      "temperature",
+      "precipitation",
+      "forecast-uncertainty"
+    ],
+    "recheckBefore": "2026-08-27",
+    "notes": "三模型分歧大，不做平均；页面以区间和当天 go/no-go 表达。"
+  },
+  {
+    "id": "gdfy-summer-program-2026",
+    "title": "广东省非遗馆 2026『我在非遗馆过暑假』活动",
+    "url": "https://static.nfnews.com/content/202607/09/c12607938.html",
+    "type": "editorial",
+    "role": "fact",
+    "language": "zh-CN",
+    "status": "confirmed",
+    "checkedAt": "2026-08-23",
+    "supports": [
+      "event-window",
+      "weekend-workshop-hours",
+      "onsite-signup",
+      "limited-capacity",
+      "stamp-activity"
+    ],
+    "recheckBefore": "2026-08-28",
+    "notes": "确认周末 10:30–16:30 有传承人现场教学和现场免费报名，但没有公布 8 月 29 日具体技艺与余量。"
+  },
+  {
+    "id": "gdfy-summer-night-hours-2026",
+    "title": "广州暑期文博场馆延时开放信息",
+    "url": "https://m.21jingji.com/article/20260709/herald/7e925addbccaaa71762363626ea55238.html",
+    "type": "editorial",
+    "role": "fact",
+    "language": "zh-CN",
+    "status": "confirmed",
+    "checkedAt": "2026-08-23",
+    "supports": [
+      "opening-hours",
+      "last-entry",
+      "free-individual-entry"
+    ],
+    "recheckBefore": "2026-08-29",
+    "notes": "转述广州政府网及场馆信息：广东省非遗馆 7 月 10 日至 8 月 30 日 09:00–21:00，20:30 停止入场，个人免预约。"
+  },
+  {
+    "id": "cantonese-opera-daily-program-2026",
+    "title": "文博荟萃 浸润西关风华",
+    "url": "https://www.lw.gov.cn/ztzl/ltlwzqxg/lzjdwbhc/content/post_10835824.html",
+    "type": "official",
+    "role": "fact",
+    "language": "zh-CN",
+    "status": "recheck",
+    "checkedAt": "2026-08-23",
+    "supports": [
+      "daily-performance-program",
+      "museum-program-context"
+    ],
+    "recheckBefore": "2026-08-27",
+    "notes": "荔湾区政府 2026 年页面确认广福台惠民展演每日三场，但未给旅行日期的具体时间、剧目和演员。"
+  },
+  {
+    "id": "gdmuseum-cultural-creative-shop",
+    "title": "广东省博物馆文创产业",
+    "url": "https://www.gdmuseum.org.cn/col679/index",
+    "type": "official",
+    "role": "fact",
+    "language": "zh-CN",
+    "status": "confirmed",
+    "checkedAt": "2026-08-23",
+    "supports": [
+      "museum-shop",
+      "cultural-creative-products"
+    ],
+    "recheckBefore": "2026-08-28",
+    "notes": "支持馆内设有粤博文创商店；不证明某个具体商品旅行当天有库存。"
+  },
+  {
+    "id": "haixin-bridge-access-rule",
+    "title": "海心桥调整预约通行规则",
+    "url": "https://www.gz.gov.cn/zlgz/wlzx/content/post_9752718.html",
+    "type": "official",
+    "role": "fact",
+    "language": "zh-CN",
+    "status": "recheck",
+    "checkedAt": "2026-08-23",
+    "supports": [
+      "reservation-rule",
+      "crowd-control"
+    ],
+    "recheckBefore": "2026-08-27",
+    "notes": "当前规则为仅法定节假日分时预约，仍可能临时限流；本行程因时段冲突不正式安排。"
+  },
+  {
+    "id": "gz-cultural-center-silver-hairpin",
+    "title": "广州市文化馆银簪体验详情",
+    "url": "https://gz-arts.com/wx-web/offline/detail?id=1287492464512401408&appId=1331774887718555650",
+    "type": "official",
+    "role": "fact",
+    "language": "zh-CN",
+    "status": "confirmed",
+    "checkedAt": "2026-08-24",
+    "supports": [
+      "time",
+      "price",
+      "age",
+      "venue"
+    ],
+    "recheckBefore": "2026-08-27"
+  },
+  {
+    "id": "baietan-opening-notice",
+    "title": "白鹅潭馆区参观公告",
+    "url": "https://www.gdmoa.org/Media_Center/Notice/202501/t20250122_17967.html",
+    "type": "official",
+    "role": "fact",
+    "language": "zh-CN",
+    "status": "recheck",
+    "checkedAt": "2026-08-24",
+    "supports": [
+      "visit-rules"
+    ],
+    "recheckBefore": "2026-08-28"
+  },
+  {
+    "id": "ocean-world-reopening",
+    "title": "广州海洋馆升级重开",
+    "url": "https://www.gz.gov.cn/zlgz/wlzx/content/post_9719394.html",
+    "type": "official",
+    "role": "fact",
+    "language": "zh-CN",
+    "status": "confirmed",
+    "checkedAt": "2026-08-24",
+    "supports": [
+      "identity",
+      "reopening"
+    ]
+  },
+  {
+    "id": "ocean-world-weekend-night",
+    "title": "广州动物园周末夜间活动",
+    "url": "https://lyylj.gz.gov.cn/zhzx/tpxw/content/post_10795245.html",
+    "type": "official",
+    "role": "fact",
+    "language": "zh-CN",
+    "status": "confirmed",
+    "checkedAt": "2026-08-24",
+    "supports": [
+      "night-hours"
+    ],
+    "recheckBefore": "2026-08-28"
+  },
+  {
+    "id": "ocean-world-qunar-price",
+    "title": "广州海洋馆公开票务展示",
+    "url": "https://touch.piao.qunar.com/touch/detail.htm?id=11133",
+    "type": "ota",
+    "role": "lead",
+    "language": "zh-CN",
+    "status": "price-pending",
+    "checkedAt": "2026-08-24",
+    "supports": [
+      "display-price"
+    ],
+    "notes": "夜场双人 ¥125 起/单人 ¥86 起；不是 8/29 checkout 证据。"
+  },
+  {
+    "id": "nmc-typhoon-2026-08-24",
+    "title": "中央气象台台风公报",
+    "url": "https://www.nmc.cn/publish/typhoon/warning.html",
+    "type": "official",
+    "role": "risk",
+    "language": "zh-CN",
+    "status": "active",
+    "checkedAt": "2026-08-24",
+    "supports": [
+      "tropical-systems",
+      "wind-risk"
+    ],
+    "recheckBefore": "2026-08-27"
+  },
+  {
+    "id": "nmc-guangzhou-forecast-2026-08-24",
+    "title": "中央气象台广州预报",
+    "url": "https://www.nmc.cn/publish/forecast/AGD/guangzhou.html",
+    "type": "official",
+    "role": "risk",
+    "language": "zh-CN",
+    "status": "active",
+    "checkedAt": "2026-08-24",
+    "supports": [
+      "city-forecast"
+    ],
+    "recheckBefore": "2026-08-27"
+  }
+]

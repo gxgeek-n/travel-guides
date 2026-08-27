@@ -1,0 +1,79 @@
+[
+  {
+    "id": "silver-hairpin-2026-08-28",
+    "name": "Silver hairpin workshop",
+    "name_zh": "银簪体验课",
+    "scope": "hosted",
+    "city": "广州",
+    "area": "海珠",
+    "status": "confirmed",
+    "startsAt": "2026-08-28T14:30:00+08:00",
+    "endsAt": "2026-08-28T15:30:00+08:00",
+    "hostPoiId": "guangzhou-cultural-center-hanmo",
+    "coords": [
+      23.075707,
+      113.330222
+    ],
+    "routeImpact": "anchor",
+    "whyWorthIt": "已报名的岭南手作体验。",
+    "plan": "13:00 从永庆坊出发，14:10 前抵达。",
+    "tip": "¥50/人，12–65 岁。",
+    "officialUrl": "https://gz-arts.com/wx-web/offline/detail?id=1287492464512401408&appId=1331774887718555650",
+    "sourceIds": [
+      "gz-cultural-center-silver-hairpin"
+    ],
+    "recheckAt": "2026-08-27"
+  },
+  {
+    "id": "gdmuseum-booking-2026-08-28",
+    "name": "Guangdong Museum booked entry",
+    "name_zh": "广东省博物馆已预约入馆",
+    "scope": "venue",
+    "city": "广州",
+    "area": "珠江新城",
+    "status": "confirmed",
+    "startsAt": "2026-08-28T17:00:00+08:00",
+    "endsAt": "2026-08-28T19:45:00+08:00",
+    "venuePoiId": "guangdong-museum",
+    "coords": [
+      23.114763,
+      113.326369
+    ],
+    "routeImpact": "anchor",
+    "whyWorthIt": "已预约的广州文化锚点。",
+    "plan": "17:00 前完成安检。",
+    "tip": "自然/海洋/古生物相关展厅检修情况复核。",
+    "officialUrl": "https://www.gdmuseum.org.cn/cn/col51/18020",
+    "sourceIds": [
+      "gdmuseum-halls-suspended"
+    ],
+    "recheckAt": "2026-08-27"
+  },
+  {
+    "id": "ocean-night-2026-08-29",
+    "name": "Guangzhou Ocean World weekend night session",
+    "name_zh": "广州海洋馆周末夜场",
+    "scope": "venue",
+    "city": "广州",
+    "area": "广州动物园",
+    "status": "price-pending",
+    "startsAt": "2026-08-29T17:00:00+08:00",
+    "endsAt": "2026-08-29T21:00:00+08:00",
+    "venuePoiId": "guangzhou-ocean-world",
+    "coords": [
+      23.14373,
+      113.304802
+    ],
+    "routeImpact": "anchor",
+    "whyWorthIt": "雨天仍可执行的室内娱乐锚点。",
+    "plan": "计划 18:30–20:45 游览。",
+    "tip": "夜场时间有官方依据；8/29 最终 SKU/支付价未核。",
+    "officialUrl": "https://lyylj.gz.gov.cn/zhzx/tpxw/content/post_10795245.html",
+    "sourceIds": [
+      "ocean-world-reopening",
+      "ocean-world-weekend-night",
+      "ocean-world-qunar-price"
+    ],
+    "recheckAt": "2026-08-28"
+  }
+]

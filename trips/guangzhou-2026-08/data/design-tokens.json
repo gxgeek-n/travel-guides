@@ -1,0 +1,51 @@
+{
+  "name": "lingnan-vermilion-jade",
+  "mood": ["岭南骑楼", "朱砂", "翡翠", "米纸", "高信息清晰度"],
+  "color": {
+    "background": "#f7f0df",
+    "surface": "#fffdf7",
+    "surfaceMuted": "#f3ead8",
+    "text": "#2b201b",
+    "muted": "#76685e",
+    "accent": "#167a67",
+    "accentSoft": "rgba(22, 122, 103, 0.12)",
+    "route": "#a13d2d",
+    "marker": "#c78b24",
+    "warning": "#a13d2d",
+    "line": "rgba(95, 65, 45, 0.20)"
+  },
+  "type": {
+    "fontFamily": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", \"PingFang SC\", sans-serif",
+    "title": { "size": "24px", "lineHeight": "1.18", "weight": 850 },
+    "section": { "size": "13px", "lineHeight": "1.35", "weight": 850 },
+    "cardTitle": { "size": "15px", "lineHeight": "1.35", "weight": 850 },
+    "body": { "size": "13px", "lineHeight": "1.5", "weight": 400 },
+    "meta": { "size": "12px", "lineHeight": "1.45", "weight": 400 },
+    "button": { "size": "12px", "lineHeight": "1.2", "weight": 750 },
+    "popup": { "size": "13px", "lineHeight": "1.45", "weight": 400 }
+  },
+  "spacing": { "xs": "4px", "sm": "8px", "md": "12px", "lg": "16px", "xl": "22px" },
+  "radius": { "control": "8px", "card": "10px", "panel": "10px", "pill": "999px" },
+  "shadow": {
+    "card": "0 8px 20px rgba(83, 48, 30, 0.06)",
+    "panel": "0 24px 60px rgba(83, 48, 30, 0.18)",
+    "marker": "0 9px 18px rgba(0, 0, 0, 0.25)"
+  },
+  "component": {
+    "sidebarDensity": "compact",
+    "cardBorder": "1px solid var(--line)",
+    "buttonStyle": "quiet-outline",
+    "badgeStyle": "soft-pill",
+    "drawerStyle": "floating-panel"
+  },
+  "map": {
+    "markerShape": "circle",
+    "routeLine": "sequence-guidance",
+    "assignedMarkerLabel": "route-order",
+    "candidateMarkerLabel": "category-initial",
+    "draftMarkerLabel": "+",
+    "fitPadding": [30, 30]
+  },
+  "motion": { "durationFast": "120ms", "durationNormal": "180ms", "easing": "ease-out" },
+  "avoid": ["excessive-animation", "generic-gradient-orbs", "decorative-elements-that-hide-map-workflow"]
+}
