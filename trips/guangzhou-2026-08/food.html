@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="theme-color" content="#8f3f31">
+  <meta name="description" content="广州三天分类美食攻略：早茶、粤菜、粉面粥饭、糖水小吃、夜宵与常见踩雷。">
+  <title>广州三天美食攻略｜吃什么、怎么点、哪些不必追</title>
+  <link rel="stylesheet" href="../../assets/trip.css">
+  <style>
+    :root {
+      --ink:#20312c; --muted:#65756f; --paper:#fffdf8; --line:#e5ddd1;
+      --red:#8f3f31; --red-dark:#4e2926; --gold:#b57a24; --green:#2f6f5e;
+      --orange:#a75a28; --grey:#5f6966;
+    }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; color:var(--ink); background:#f5f0e8; }
+    a { color:inherit; }
+    .shell { max-width:1040px; margin:0 auto; padding:18px; }
+    .hero { position:relative; overflow:hidden; margin:18px 0; padding:30px; border-radius:26px; color:#fff; background:linear-gradient(135deg,var(--red),var(--red-dark)); }
+    .hero::after { content:"食"; position:absolute; right:-12px; bottom:-75px; font:800 13rem/1 serif; color:rgba(255,255,255,.07); }
+    .hero > * { position:relative; z-index:1; }
+    .back { text-decoration:none; opacity:.9; }
+    .eyebrow { margin:24px 0 5px; letter-spacing:.11em; font-size:.78rem; font-weight:800; opacity:.78; }
+    h1 { margin:0; max-width:760px; font-size:clamp(2.25rem,8vw,4.7rem); line-height:1.02; letter-spacing:-.04em; }
+    .lead { max-width:760px; margin:16px 0 0; font-size:1.04rem; line-height:1.75; opacity:.92; }
+    .hero-links { display:flex; flex-wrap:wrap; gap:10px; margin-top:22px; }
+    .hero-links a { padding:11px 16px; border:1px solid rgba(255,255,255,.38); border-radius:999px; text-decoration:none; font-weight:750; }
+    .hero-links a:first-child { color:var(--red); background:#fff; border-color:#fff; }
+    .notice { margin:18px 0; padding:17px 19px; border:1px solid #ecd39c; border-left:5px solid var(--gold); border-radius:14px; background:#fff7e4; line-height:1.65; }
+    .notice strong { color:#744a0d; }
+    .section-title { margin:34px 0 12px; }
+    .section-title p { margin:5px 0 0; color:var(--muted); line-height:1.65; }
+    .section-title h2 { margin:0; font-size:clamp(1.55rem,4vw,2.15rem); }
+    .plan-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:13px; }
+    .plan-card,.food-card,.source-card { border:1px solid var(--line); border-radius:18px; background:var(--paper); box-shadow:0 6px 24px rgba(69,50,37,.045); }
+    .plan-card { padding:18px; }
+    .plan-card .date { color:var(--red); font-size:.8rem; font-weight:850; letter-spacing:.05em; }
+    .plan-card h3 { margin:8px 0; font-size:1.08rem; }
+    .plan-card p { margin:7px 0 0; color:var(--muted); line-height:1.6; }
+    .plan-card .flex { margin-top:12px; padding-top:12px; border-top:1px dashed var(--line); }
+    .legend,.filters,.category-nav { display:flex; flex-wrap:wrap; gap:8px; }
+    .legend { margin:18px 0 6px; }
+    .chip { display:inline-flex; align-items:center; gap:5px; padding:6px 10px; border-radius:999px; font-size:.76rem; font-weight:800; }
+    .chip.priority { color:#fff; background:var(--green); }
+    .chip.route { color:#fff; background:var(--gold); }
+    .chip.mixed { color:#fff; background:var(--orange); }
+    .chip.skip { color:#fff; background:var(--grey); }
+    .toolbar { position:sticky; top:8px; z-index:5; margin:20px 0; padding:12px; border:1px solid rgba(229,221,209,.9); border-radius:18px; background:rgba(255,253,248,.94); backdrop-filter:blur(14px); }
+    .filters button,.category-nav a { appearance:none; border:1px solid var(--line); border-radius:999px; padding:8px 12px; color:var(--ink); background:#fff; font:inherit; font-size:.8rem; font-weight:750; text-decoration:none; cursor:pointer; }
+    .filters button[aria-pressed="true"] { color:#fff; background:var(--red); border-color:var(--red); }
+    .category-nav { margin-top:9px; padding-top:9px; border-top:1px solid var(--line); }
+    .category { scroll-margin-top:130px; margin-top:32px; }
+    .category-head { display:grid; grid-template-columns:minmax(150px,.55fr) minmax(240px,1.45fr); align-items:end; gap:18px; margin-bottom:13px; }
+    .category-head h2 { margin:0; color:var(--red); font-size:clamp(1.5rem,4vw,2.1rem); }
+    .category-head p { margin:0; color:var(--muted); line-height:1.6; }
+    .food-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:13px; }
+    .food-card { display:flex; flex-direction:column; gap:12px; padding:18px; }
+    .food-card[hidden] { display:none; }
+    .food-top { display:flex; justify-content:space-between; align-items:flex-start; gap:12px; }
+    .food-card h3 { margin:0; font-size:1.08rem; line-height:1.35; }
+    .route { margin:4px 0 0; color:var(--muted); font-size:.82rem; }
+    .details { display:grid; grid-template-columns:64px 1fr; gap:7px 11px; font-size:.91rem; line-height:1.55; }
+    .details dt { color:var(--red); font-weight:800; }
+    .details dd { margin:0; color:#495953; }
+    .evidence { margin-top:auto; padding-top:10px; border-top:1px dashed var(--line); color:#7b8984; font-size:.75rem; }
+    .empty { display:none; padding:26px; border:1px dashed var(--line); border-radius:18px; color:var(--muted); text-align:center; background:var(--paper); }
+    .source-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
+    .source-card { padding:16px; }
+    .source-card h3 { margin:0 0 7px; font-size:1rem; }
+    .source-card p { margin:0; color:var(--muted); font-size:.88rem; line-height:1.55; }
+    .source-card a { display:inline-block; margin:8px 8px 0 0; color:var(--red); font-size:.82rem; font-weight:750; }
+    .loading { padding:36px; text-align:center; color:var(--muted); }
+    .footer { padding:32px 8px; color:var(--muted); text-align:center; font-size:.86rem; }
+    @media (max-width:760px) {
+      .hero { padding:24px 20px; }
+      .plan-grid,.food-grid,.source-grid { grid-template-columns:1fr; }
+      .category-head { grid-template-columns:1fr; gap:5px; }
+      .toolbar { top:5px; }
+      .category-nav { flex-wrap:nowrap; overflow-x:auto; padding-bottom:2px; }
+      .category-nav a { flex:0 0 auto; }
+    }
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <header class="hero">
+      <a class="back" href="./">← 返回广州完整攻略</a>
+      <p class="eyebrow">GUANGZHOU FOOD NOTES · 2026.08</p>
+      <h1>吃什么，怎么点，哪些不用追</h1>
+      <p class="lead">两位成人、住永庆坊、三天六大片区。把此前讨论的餐厅、小红书帖子与点点 AI 补充统一归类，重点不是“打卡最多”，而是吃到杭州不容易复制的广州味道。</p>
+      <div class="hero-links">
+        <a href="#three-days">直接看三天吃法</a>
+        <a href="maps/itinerary-map.html">打开完整行程与地图</a>
+      </div>
+    </header>
+
+    <div class="notice"><strong>先说证据边界：</strong>点点与评论区只用于发现口味分歧、排队和分店风险，不证明卫生、服务或品质事实。涉及“难吃、调包、态度差”等个体经历，本页一律转成“控制预期/现场核对”的动作，不给店铺定罪。营业、折扣、售罄与排队以当天为准。</div>
+
+    <section id="three-days">
+      <div class="section-title">
+        <h2>这趟实际怎么吃</h2>
+        <p>正式行程没有被自动改写。下面把已排餐厅与更稳替代放在一起，你可以临场二选一。</p>
+      </div>
+      <div id="plan-grid" class="plan-grid"><div class="loading">正在读取三天餐饮计划…</div></div>
+    </section>
+
+    <section>
+      <div class="section-title">
+        <h2>分类餐厅清单</h2>
+        <p>“优先吃”是本次路线与辨识度的交集；“顺路可吃”不值得跨区；“口碑分化”要看你能否接受它的风格；“建议跳过”主要是节省胃口和时间。</p>
+      </div>
+      <div class="legend" aria-label="状态说明">
+        <span class="chip priority">优先吃</span>
+        <span class="chip route">顺路可吃</span>
+        <span class="chip mixed">口碑分化</span>
+        <span class="chip skip">建议跳过</span>
+      </div>
+      <div class="toolbar">
+        <div class="filters" aria-label="筛选餐厅状态">
+          <button type="button" data-filter="all" aria-pressed="true">全部</button>
+          <button type="button" data-filter="priority" aria-pressed="false">优先吃</button>
+          <button type="button" data-filter="route" aria-pressed="false">顺路可吃</button>
+          <button type="button" data-filter="mixed" aria-pressed="false">口碑分化</button>
+          <button type="button" data-filter="skip" aria-pressed="false">建议跳过</button>
+        </div>
+        <nav id="category-nav" class="category-nav" aria-label="美食分类"></nav>
+      </div>
+      <div id="categories"><div class="loading">正在读取分类攻略…</div></div>
+      <div id="empty" class="empty">这个筛选条件下没有餐厅。</div>
+    </section>
+
+    <section id="sources">
+      <div class="section-title">
+        <h2>来源与使用方法</h2>
+        <p>门店列表负责核对“在哪里、什么时候大致营业”；社交内容只负责回答“大家在争议什么”。</p>
+      </div>
+      <div id="source-grid" class="source-grid"><div class="loading">正在读取来源…</div></div>
+    </section>
+  </main>
+  <footer class="footer">个人旅行规划参考 · 不含个人订单与账号信息 · 到店前请复核营业和排队</footer>
+
+  <noscript><div class="shell notice">此分类页需要浏览器启用 JavaScript 才能读取同目录的结构化美食数据；完整行程与地图仍可正常打开。</div></noscript>
+  <script>
+    const statusNames = { priority:'优先吃', route:'顺路可吃', mixed:'口碑分化', skip:'建议跳过' };
+    const evidenceNames = {
+      'verified+community':'门店信息已核对 + 社区体验',
+      'community':'社区体验线索',
+      'route':'路线判断',
+      'community+route':'社区体验 + 路线判断',
+      'community-conflict':'社区证据冲突',
+      'evidence-policy':'证据规则'
+    };
+    const escapeHtml = value => String(value ?? '').replace(/[&<>"]/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[ch]));
+    const linkHtml = url => `<a href="${escapeHtml(url)}" rel="noopener noreferrer" target="_blank">查看来源 ↗</a>`;
+
+    function renderPlan(plans) {
+      document.querySelector('#plan-grid').innerHTML = plans.map(plan => `
+        <article class="plan-card">
+          <div class="date">${escapeHtml(plan.date)}</div>
+          <h3>${escapeHtml(plan.route)}</h3>
+          <p>${escapeHtml(plan.primary)}</p>
+          <p class="flex"><strong>灵活替换：</strong>${escapeHtml(plan.better_if_flexible)}</p>
+        </article>`).join('');
+    }
+
+    function renderCategories(categories) {
+      document.querySelector('#category-nav').innerHTML = categories.map(category =>
+        `<a href="#${escapeHtml(category.id)}">${escapeHtml(category.name)}</a>`).join('');
+      document.querySelector('#categories').innerHTML = categories.map(category => `
+        <section class="category" id="${escapeHtml(category.id)}">
+          <div class="category-head">
+            <h2>${escapeHtml(category.name)}</h2>
+            <p>${escapeHtml(category.summary)}</p>
+          </div>
+          <div class="food-grid">
+            ${category.items.map(item => `
+              <article class="food-card" data-status="${escapeHtml(item.status)}">
+                <div class="food-top">
+                  <div><h3>${escapeHtml(item.name)}</h3><p class="route">${escapeHtml(item.route)}</p></div>
+                  <span class="chip ${escapeHtml(item.status)}">${escapeHtml(statusNames[item.status])}</span>
+                </div>
+                <dl class="details">
+                  <dt>怎么点</dt><dd>${escapeHtml(item.order)}</dd>
+                  <dt>为什么</dt><dd>${escapeHtml(item.why)}</dd>
+                  <dt>避雷点</dt><dd>${escapeHtml(item.caution)}</dd>
+                </dl>
+                <div class="evidence">证据：${escapeHtml(evidenceNames[item.evidence] || item.evidence)}</div>
+              </article>`).join('')}
+          </div>
+        </section>`).join('');
+    }
+
+    function renderSources(sources) {
+      document.querySelector('#source-grid').innerHTML = sources.map(source => {
+        const urls = source.urls || (source.url ? [source.url] : []);
+        return `<article class="source-card">
+          <h3>${escapeHtml(source.name)} · ${escapeHtml(source.date)}</h3>
+          <p>${escapeHtml(source.note || source.role)}</p>
+          ${urls.map(linkHtml).join('')}
+        </article>`;
+      }).join('');
+    }
+
+    function setFilter(filter) {
+      document.querySelectorAll('.filters button').forEach(button =>
+        button.setAttribute('aria-pressed', String(button.dataset.filter === filter)));
+      document.querySelectorAll('.food-card').forEach(card => {
+        card.hidden = filter !== 'all' && card.dataset.status !== filter;
+      });
+      document.querySelectorAll('.category').forEach(category => {
+        const visible = [...category.querySelectorAll('.food-card')].some(card => !card.hidden);
+        category.hidden = !visible;
+      });
+      const anyVisible = [...document.querySelectorAll('.food-card')].some(card => !card.hidden);
+      document.querySelector('#empty').style.display = anyVisible ? 'none' : 'block';
+    }
+
+    fetch('data/food-guide.json')
+      .then(response => {
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        return response.json();
+      })
+      .then(data => {
+        renderPlan(data.three_day_plan);
+        renderCategories(data.categories);
+        renderSources(data.sources);
+        document.querySelectorAll('.filters button').forEach(button =>
+          button.addEventListener('click', () => setFilter(button.dataset.filter)));
+      })
+      .catch(error => {
+        document.querySelector('#plan-grid').innerHTML = '<div class="notice">美食数据暂时载入失败，请返回完整攻略稍后重试。</div>';
+        document.querySelector('#categories').innerHTML = '';
+        document.querySelector('#source-grid').innerHTML = '';
+        console.error(error);
+      });
+  </script>
+</body>
+</html>

@@ -21,7 +21,9 @@
     .day h2 { margin:0 0 5px; }
     .day p { margin:5px 0; color:#5f706a; }
     .day .time { color:#8f3f31; font-weight:700; }
-    .cta { display:inline-flex; margin-top:20px; padding:13px 18px; border-radius:999px; background:#fff; color:#8f3f31!important; font-weight:700; text-decoration:none; }
+    .hero-actions { display:flex; flex-wrap:wrap; gap:10px; margin-top:20px; }
+    .cta { display:inline-flex; padding:13px 18px; border:1px solid rgba(255,255,255,.45); border-radius:999px; background:#fff; color:#8f3f31!important; font-weight:700; text-decoration:none; }
+    .cta.secondary { color:#fff!important; background:transparent; }
     .notice { margin:18px 0; padding:15px 17px; border-left:4px solid #d49b32; background:#fff5dc; border-radius:10px; }
     footer { text-align:center; color:#687872; padding:22px; }
   </style>
@@ -39,7 +41,10 @@
         <div class="fact"><strong>1场夜游</strong>广州海洋馆周末夜场</div>
         <div class="fact"><strong>06:20返杭</strong>最后一晚住机场附近</div>
       </div>
-      <a class="cta" href="maps/itinerary-map.html">打开完整文字攻略与交互地图 →</a>
+      <div class="hero-actions">
+        <a class="cta" href="maps/itinerary-map.html">打开完整文字攻略与交互地图 →</a>
+        <a class="cta secondary" href="food.html">单独查看广州美食攻略 →</a>
+      </div>
     </section>
 
     <div class="notice">公开版不含订单号、个人证件、手机号或账号信息。票价、天气、营业、预约和航班状态以出发前及当天复核为准。</div>
