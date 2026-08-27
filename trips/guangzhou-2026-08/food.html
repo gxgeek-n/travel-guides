@@ -31,6 +31,10 @@
     .hero-links a:first-child { color:var(--red); background:#fff; border-color:#fff; }
     .notice { margin:18px 0; padding:17px 19px; border:1px solid #ecd39c; border-left:5px solid var(--gold); border-radius:14px; background:#fff7e4; line-height:1.65; }
     .notice strong { color:#744a0d; }
+    .audit-panel { margin:18px 0 26px; padding:20px; border:1px solid #bfd8cf; border-radius:18px; background:#f1f8f5; }
+    .audit-panel h2 { margin:0; color:var(--green); font-size:1.25rem; }
+    .audit-panel p { margin:8px 0 0; line-height:1.65; color:#435c54; }
+    .audit-panel ol { margin:12px 0 0; padding-left:1.35rem; color:#435c54; line-height:1.65; }
     .section-title { margin:34px 0 12px; }
     .section-title p { margin:5px 0 0; color:var(--muted); line-height:1.65; }
     .section-title h2 { margin:0; font-size:clamp(1.55rem,4vw,2.15rem); }
@@ -48,6 +52,13 @@
     .chip.route { color:#fff; background:var(--gold); }
     .chip.mixed { color:#fff; background:var(--orange); }
     .chip.skip { color:#fff; background:var(--grey); }
+    .prep-chip { display:inline-flex; width:max-content; padding:5px 9px; border-radius:8px; font-size:.72rem; font-weight:850; }
+    .prep-chip.onsite_verified { color:#fff; background:#23644f; }
+    .prep-chip.partial_verified { color:#fff; background:#8a671c; }
+    .prep-chip.community_claim_only { color:#fff; background:#a25a2d; }
+    .prep-chip.group_supply_chain_only,.prep-chip.unknown { color:#fff; background:#68736f; }
+    .prep-note { padding:11px 12px; border-radius:12px; background:#f4f5f2; color:#43534d; font-size:.84rem; line-height:1.55; }
+    .prep-note strong { color:var(--ink); }
     .toolbar { position:sticky; top:8px; z-index:5; margin:20px 0; padding:12px; border:1px solid rgba(229,221,209,.9); border-radius:18px; background:rgba(255,253,248,.94); backdrop-filter:blur(14px); }
     .filters button,.category-nav a { appearance:none; border:1px solid var(--line); border-radius:999px; padding:8px 12px; color:var(--ink); background:#fff; font:inherit; font-size:.8rem; font-weight:750; text-decoration:none; cursor:pointer; }
     .filters button[aria-pressed="true"] { color:#fff; background:var(--red); border-color:var(--red); }
@@ -98,6 +109,8 @@
     </header>
 
     <div class="notice"><strong>先说证据边界：</strong>点点与评论区只用于发现口味分歧、排队和分店风险，不证明卫生、服务或品质事实。涉及“难吃、调包、态度差”等个体经历，本页一律转成“控制预期/现场核对”的动作，不给店铺定罪。营业、折扣、售罄与排队以当天为准。</div>
+
+    <section id="prep-audit" class="audit-panel"><div class="loading">正在读取早茶制作方式审计…</div></section>
 
     <section id="three-days">
       <div class="section-title">
@@ -153,6 +166,13 @@
       'community-conflict':'社区证据冲突',
       'evidence-policy':'证据规则'
     };
+    const prepStatusNames = {
+      onsite_verified:'现做证据较强',
+      partial_verified:'部分手工证据',
+      community_claim_only:'仅社区声称',
+      group_supply_chain_only:'集团供应链复杂',
+      unknown:'制作方式未知'
+    };
     const escapeHtml = value => String(value ?? '').replace(/[&<>"]/g, ch => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[ch]));
     const linkHtml = url => `<a href="${escapeHtml(url)}" rel="noopener noreferrer" target="_blank">查看来源 ↗</a>`;
 
@@ -164,6 +184,14 @@
           <p>${escapeHtml(plan.primary)}</p>
           <p class="flex"><strong>灵活替换：</strong>${escapeHtml(plan.better_if_flexible)}</p>
         </article>`).join('');
+    }
+
+    function renderPreparationAudit(audit) {
+      document.querySelector('#prep-audit').innerHTML = `
+        <h2>${escapeHtml(audit.title)}</h2>
+        <p>${escapeHtml(audit.summary)}</p>
+        <p><strong>本页实际排查范围：</strong>${escapeHtml(audit.consumer_scope)}</p>
+        <ol>${audit.on_arrival_check.map(item => `<li>${escapeHtml(item)}</li>`).join('')}</ol>`;
     }
 
     function renderCategories(categories) {
@@ -187,6 +215,9 @@
                   <dt>为什么</dt><dd>${escapeHtml(item.why)}</dd>
                   <dt>避雷点</dt><dd>${escapeHtml(item.caution)}</dd>
                 </dl>
+                ${item.prep_audit ? `
+                  <span class="prep-chip ${escapeHtml(item.prep_audit.status)}">${escapeHtml(prepStatusNames[item.prep_audit.status] || item.prep_audit.status)}</span>
+                  <div class="prep-note"><strong>制作审计：</strong>${escapeHtml(item.prep_audit.finding)}<br><strong>到店动作：</strong>${escapeHtml(item.prep_audit.action)}</div>` : ''}
                 <div class="evidence">证据：${escapeHtml(evidenceNames[item.evidence] || item.evidence)}</div>
               </article>`).join('')}
           </div>
@@ -224,6 +255,7 @@
         return response.json();
       })
       .then(data => {
+        renderPreparationAudit(data.preparation_audit);
         renderPlan(data.three_day_plan);
         renderCategories(data.categories);
         renderSources(data.sources);
@@ -231,6 +263,7 @@
           button.addEventListener('click', () => setFilter(button.dataset.filter)));
       })
       .catch(error => {
+        document.querySelector('#prep-audit').innerHTML = '<div class="notice">早茶制作方式审计暂时载入失败，请以门店菜单明示为准。</div>';
         document.querySelector('#plan-grid').innerHTML = '<div class="notice">美食数据暂时载入失败，请返回完整攻略稍后重试。</div>';
         document.querySelector('#categories').innerHTML = '';
         document.querySelector('#source-grid').innerHTML = '';
